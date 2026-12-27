@@ -1,0 +1,12 @@
+HS FITNESS — PUBLICACIÓN EN GITHUB PAGES
+
+1. Descomprime este ZIP en tu computador.
+2. Abre tu repositorio GitHub: HS-Fitness.
+3. Add file > Upload files.
+4. Sube TODO el contenido de esta carpeta, incluyendo index.html, manifest.webmanifest, service-worker.js y la carpeta icons.
+   IMPORTANTE: index.html debe quedar en la raíz del repositorio, no dentro de una subcarpeta.
+5. Commit changes.
+6. En Settings > Pages configura Deploy from a branch, main, /(root), y guarda.
+7. En Actions espera a que pages build and deployment termine correctamente.
+
+La aplicación usa almacenamiento local del navegador de cada dispositivo. Los datos no se sincronizan automáticamente entre dispositivos.
